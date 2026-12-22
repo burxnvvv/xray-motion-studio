@@ -1,3 +1,5 @@
+<img src="avatar.png" width="160" alt="Glowing X-ray skull inside scanner brackets">
+
 # X-ray Motion Studio
 
 Real-time webcam X-ray and motion effects: a skeleton fitted to you from skull to feet, plus 17 other effects.
